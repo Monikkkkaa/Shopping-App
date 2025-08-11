@@ -1,0 +1,91 @@
+/* .image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay h2 {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+} */
+
+
+
+/* Default styles (mobile first) */
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 200px; /* Adjust as needed */
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay h2 {
+    color: white;
+    font-size: 24px;  /* Adjusted base font size for mobile */
+    text-align: center;
+    margin: 0;
+}
+
+/* Tablet screens and up (min-width: 768px) */
+@media (min-width: 768px) {
+    .image-container {
+        height: 300px; /* Increase height for tablets */
+    }
+
+    .overlay h2 {
+        font-size: 28px;  /* Slightly larger font size for tablet */
+    }
+}
+
+/* Desktop screens and up (min-width: 1024px) */
+@media (min-width: 1024px) {
+    .image-container {
+        height: 400px; /* Increase height for desktops */
+    }
+
+    .overlay h2 {
+        font-size: 30px;  /* Larger font size for desktop */
+    }
+}
+
+/* Extra large screens (min-width: 1200px) */
+@media (min-width: 1200px) {
+    .image-container {
+        height: 500px; /* Larger height for very large screens */
+    }
+
+    .overlay h2 {
+        font-size: 32px;  /* Adjust font size for larger screens */
+    }
+}
